@@ -2,7 +2,7 @@ module github.com/jayme-github/fritzbox_smarthome_exporter
 
 go 1.26
 
-replace github.com/bpicode/fritzctl => github.com/matthiasfraass/fritzctl v1.4.25-0.20241219225450-a7d8cbd01248
+replace github.com/bpicode/fritzctl => github.com/matthiasfraass/fritzctl 6368fda29bf2
 
 require (
 	github.com/bpicode/fritzctl v1.4.24-0.20210413183853-48944781b59f
